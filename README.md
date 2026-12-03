@@ -1,5 +1,7 @@
 # simpleposes
 
+> **Moved:** simpleposes is now `simple_robot_streams.poses`, in the simple_robot_streams repository, which also installs `simpleposes` as an alias of it and keeps the `simpleposes-*` commands. This repository is no longer updated.
+
 Stream link poses from a publisher to any number of subscribers.
 
 - You create a **publisher** with a fixed set of links, each with its reference frame. Every `publish()` sends the poses of all links as one snapshot, stamped with the time given to it (simulation or real time).
